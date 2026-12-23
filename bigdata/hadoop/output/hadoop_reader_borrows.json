@@ -1,0 +1,834 @@
+{
+  "source": "hadoop",
+  "job_id": "hadoop_reader_borrows",
+  "title": "Lượt mượn theo độc giả",
+  "description": "MapReduce đếm giao dịch theo reader_id: mapper phát (reader_id, 1), reducer cộng dồn, sắp giảm dần theo số lượt.",
+  "generated_at": "2026-12-04T22:48:19",
+  "runtime_seconds": 4.03,
+  "columns": [
+    "reader_id",
+    "value"
+  ],
+  "rows": [
+    {
+      "reader_id": "DG0166",
+      "value": 8
+    },
+    {
+      "reader_id": "DG0038",
+      "value": 7
+    },
+    {
+      "reader_id": "DG0086",
+      "value": 7
+    },
+    {
+      "reader_id": "DG0014",
+      "value": 6
+    },
+    {
+      "reader_id": "DG0023",
+      "value": 6
+    },
+    {
+      "reader_id": "DG0029",
+      "value": 6
+    },
+    {
+      "reader_id": "DG0057",
+      "value": 6
+    },
+    {
+      "reader_id": "DG0084",
+      "value": 6
+    },
+    {
+      "reader_id": "DG0107",
+      "value": 6
+    },
+    {
+      "reader_id": "DG0114",
+      "value": 6
+    },
+    {
+      "reader_id": "DG0118",
+      "value": 6
+    },
+    {
+      "reader_id": "DG0119",
+      "value": 6
+    },
+    {
+      "reader_id": "DG0171",
+      "value": 6
+    },
+    {
+      "reader_id": "DG0011",
+      "value": 5
+    },
+    {
+      "reader_id": "DG0036",
+      "value": 5
+    },
+    {
+      "reader_id": "DG0042",
+      "value": 5
+    },
+    {
+      "reader_id": "DG0046",
+      "value": 5
+    },
+    {
+      "reader_id": "DG0054",
+      "value": 5
+    },
+    {
+      "reader_id": "DG0074",
+      "value": 5
+    },
+    {
+      "reader_id": "DG0076",
+      "value": 5
+    },
+    {
+      "reader_id": "DG0078",
+      "value": 5
+    },
+    {
+      "reader_id": "DG0094",
+      "value": 5
+    },
+    {
+      "reader_id": "DG0096",
+      "value": 5
+    },
+    {
+      "reader_id": "DG0122",
+      "value": 5
+    },
+    {
+      "reader_id": "DG0139",
+      "value": 5
+    },
+    {
+      "reader_id": "DG0144",
+      "value": 5
+    },
+    {
+      "reader_id": "DG0149",
+      "value": 5
+    },
+    {
+      "reader_id": "DG0152",
+      "value": 5
+    },
+    {
+      "reader_id": "DG0159",
+      "value": 5
+    },
+    {
+      "reader_id": "DG0181",
+      "value": 5
+    },
+    {
+      "reader_id": "DG0182",
+      "value": 5
+    },
+    {
+      "reader_id": "DG0187",
+      "value": 5
+    },
+    {
+      "reader_id": "DG0189",
+      "value": 5
+    },
+    {
+      "reader_id": "DG0203",
+      "value": 5
+    },
+    {
+      "reader_id": "DG0214",
+      "value": 5
+    },
+    {
+      "reader_id": "DG0006",
+      "value": 4
+    },
+    {
+      "reader_id": "DG0007",
+      "value": 4
+    },
+    {
+      "reader_id": "DG0009",
+      "value": 4
+    },
+    {
+      "reader_id": "DG0017",
+      "value": 4
+    },
+    {
+      "reader_id": "DG0030",
+      "value": 4
+    },
+    {
+      "reader_id": "DG0050",
+      "value": 4
+    },
+    {
+      "reader_id": "DG0056",
+      "value": 4
+    },
+    {
+      "reader_id": "DG0059",
+      "value": 4
+    },
+    {
+      "reader_id": "DG0071",
+      "value": 4
+    },
+    {
+      "reader_id": "DG0075",
+      "value": 4
+    },
+    {
+      "reader_id": "DG0079",
+      "value": 4
+    },
+    {
+      "reader_id": "DG0082",
+      "value": 4
+    },
+    {
+      "reader_id": "DG0089",
+      "value": 4
+    },
+    {
+      "reader_id": "DG0095",
+      "value": 4
+    },
+    {
+      "reader_id": "DG0115",
+      "value": 4
+    },
+    {
+      "reader_id": "DG0117",
+      "value": 4
+    },
+    {
+      "reader_id": "DG0121",
+      "value": 4
+    },
+    {
+      "reader_id": "DG0123",
+      "value": 4
+    },
+    {
+      "reader_id": "DG0125",
+      "value": 4
+    },
+    {
+      "reader_id": "DG0126",
+      "value": 4
+    },
+    {
+      "reader_id": "DG0150",
+      "value": 4
+    },
+    {
+      "reader_id": "DG0161",
+      "value": 4
+    },
+    {
+      "reader_id": "DG0174",
+      "value": 4
+    },
+    {
+      "reader_id": "DG0178",
+      "value": 4
+    },
+    {
+      "reader_id": "DG0179",
+      "value": 4
+    },
+    {
+      "reader_id": "DG0190",
+      "value": 4
+    },
+    {
+      "reader_id": "DG0193",
+      "value": 4
+    },
+    {
+      "reader_id": "DG0195",
+      "value": 4
+    },
+    {
+      "reader_id": "DG0204",
+      "value": 4
+    },
+    {
+      "reader_id": "DG0002",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0004",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0012",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0015",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0019",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0032",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0034",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0039",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0040",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0041",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0044",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0045",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0048",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0052",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0053",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0061",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0062",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0070",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0072",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0073",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0092",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0099",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0101",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0106",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0108",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0109",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0110",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0112",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0116",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0127",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0128",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0130",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0132",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0134",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0135",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0136",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0137",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0138",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0142",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0146",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0147",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0148",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0155",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0157",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0164",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0172",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0177",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0188",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0194",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0197",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0198",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0202",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0205",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0219",
+      "value": 3
+    },
+    {
+      "reader_id": "DG0001",
+      "value": 2
+    },
+    {
+      "reader_id": "DG0008",
+      "value": 2
+    },
+    {
+      "reader_id": "DG0018",
+      "value": 2
+    },
+    {
+      "reader_id": "DG0021",
+      "value": 2
+    },
+    {
+      "reader_id": "DG0022",
+      "value": 2
+    },
+    {
+      "reader_id": "DG0024",
+      "value": 2
+    },
+    {
+      "reader_id": "DG0026",
+      "value": 2
+    },
+    {
+      "reader_id": "DG0033",
+      "value": 2
+    },
+    {
+      "reader_id": "DG0035",
+      "value": 2
+    },
+    {
+      "reader_id": "DG0043",
+      "value": 2
+    },
+    {
+      "reader_id": "DG0049",
+      "value": 2
+    },
+    {
+      "reader_id": "DG0051",
+      "value": 2
+    },
+    {
+      "reader_id": "DG0058",
+      "value": 2
+    },
+    {
+      "reader_id": "DG0064",
+      "value": 2
+    },
+    {
+      "reader_id": "DG0067",
+      "value": 2
+    },
+    {
+      "reader_id": "DG0088",
+      "value": 2
+    },
+    {
+      "reader_id": "DG0091",
+      "value": 2
+    },
+    {
+      "reader_id": "DG0093",
+      "value": 2
+    },
+    {
+      "reader_id": "DG0097",
+      "value": 2
+    },
+    {
+      "reader_id": "DG0104",
+      "value": 2
+    },
+    {
+      "reader_id": "DG0105",
+      "value": 2
+    },
+    {
+      "reader_id": "DG0120",
+      "value": 2
+    },
+    {
+      "reader_id": "DG0124",
+      "value": 2
+    },
+    {
+      "reader_id": "DG0129",
+      "value": 2
+    },
+    {
+      "reader_id": "DG0143",
+      "value": 2
+    },
+    {
+      "reader_id": "DG0154",
+      "value": 2
+    },
+    {
+      "reader_id": "DG0163",
+      "value": 2
+    },
+    {
+      "reader_id": "DG0168",
+      "value": 2
+    },
+    {
+      "reader_id": "DG0173",
+      "value": 2
+    },
+    {
+      "reader_id": "DG0175",
+      "value": 2
+    },
+    {
+      "reader_id": "DG0176",
+      "value": 2
+    },
+    {
+      "reader_id": "DG0185",
+      "value": 2
+    },
+    {
+      "reader_id": "DG0191",
+      "value": 2
+    },
+    {
+      "reader_id": "DG0192",
+      "value": 2
+    },
+    {
+      "reader_id": "DG0206",
+      "value": 2
+    },
+    {
+      "reader_id": "DG0207",
+      "value": 2
+    },
+    {
+      "reader_id": "DG0208",
+      "value": 2
+    },
+    {
+      "reader_id": "DG0211",
+      "value": 2
+    },
+    {
+      "reader_id": "DG0212",
+      "value": 2
+    },
+    {
+      "reader_id": "DG0215",
+      "value": 2
+    },
+    {
+      "reader_id": "DG0216",
+      "value": 2
+    },
+    {
+      "reader_id": "DG0217",
+      "value": 2
+    },
+    {
+      "reader_id": "DG0220",
+      "value": 2
+    },
+    {
+      "reader_id": "DG0005",
+      "value": 1
+    },
+    {
+      "reader_id": "DG0013",
+      "value": 1
+    },
+    {
+      "reader_id": "DG0016",
+      "value": 1
+    },
+    {
+      "reader_id": "DG0020",
+      "value": 1
+    },
+    {
+      "reader_id": "DG0027",
+      "value": 1
+    },
+    {
+      "reader_id": "DG0028",
+      "value": 1
+    },
+    {
+      "reader_id": "DG0031",
+      "value": 1
+    },
+    {
+      "reader_id": "DG0037",
+      "value": 1
+    },
+    {
+      "reader_id": "DG0047",
+      "value": 1
+    },
+    {
+      "reader_id": "DG0060",
+      "value": 1
+    },
+    {
+      "reader_id": "DG0063",
+      "value": 1
+    },
+    {
+      "reader_id": "DG0065",
+      "value": 1
+    },
+    {
+      "reader_id": "DG0068",
+      "value": 1
+    },
+    {
+      "reader_id": "DG0069",
+      "value": 1
+    },
+    {
+      "reader_id": "DG0077",
+      "value": 1
+    },
+    {
+      "reader_id": "DG0083",
+      "value": 1
+    },
+    {
+      "reader_id": "DG0085",
+      "value": 1
+    },
+    {
+      "reader_id": "DG0087",
+      "value": 1
+    },
+    {
+      "reader_id": "DG0090",
+      "value": 1
+    },
+    {
+      "reader_id": "DG0098",
+      "value": 1
+    },
+    {
+      "reader_id": "DG0100",
+      "value": 1
+    },
+    {
+      "reader_id": "DG0102",
+      "value": 1
+    },
+    {
+      "reader_id": "DG0103",
+      "value": 1
+    },
+    {
+      "reader_id": "DG0113",
+      "value": 1
+    },
+    {
+      "reader_id": "DG0131",
+      "value": 1
+    },
+    {
+      "reader_id": "DG0140",
+      "value": 1
+    },
+    {
+      "reader_id": "DG0141",
+      "value": 1
+    },
+    {
+      "reader_id": "DG0145",
+      "value": 1
+    },
+    {
+      "reader_id": "DG0151",
+      "value": 1
+    },
+    {
+      "reader_id": "DG0156",
+      "value": 1
+    },
+    {
+      "reader_id": "DG0158",
+      "value": 1
+    },
+    {
+      "reader_id": "DG0162",
+      "value": 1
+    },
+    {
+      "reader_id": "DG0165",
+      "value": 1
+    },
+    {
+      "reader_id": "DG0167",
+      "value": 1
+    },
+    {
+      "reader_id": "DG0169",
+      "value": 1
+    },
+    {
+      "reader_id": "DG0180",
+      "value": 1
+    },
+    {
+      "reader_id": "DG0183",
+      "value": 1
+    },
+    {
+      "reader_id": "DG0184",
+      "value": 1
+    },
+    {
+      "reader_id": "DG0196",
+      "value": 1
+    },
+    {
+      "reader_id": "DG0199",
+      "value": 1
+    },
+    {
+      "reader_id": "DG0200",
+      "value": 1
+    },
+    {
+      "reader_id": "DG0201",
+      "value": 1
+    },
+    {
+      "reader_id": "DG0213",
+      "value": 1
+    },
+    {
+      "reader_id": "DG0218",
+      "value": 1
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+/* SmartLibrary — màu thương hiệu (PROJECT_CONTRACT.md mục 7) */
+@theme {
+  --color-navy: #0b2341;
+  --color-navy-light: #16345c;
+  --color-pastel: #a9d6e5;
+  --color-pastel-soft: #e3f2f8;
+  --color-accent: #ffb703;
+  --color-accent-soft: #fff3d6;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  @apply bg-slate-50 text-slate-800 antialiased;
+  font-family: "Segoe UI", "Inter", system-ui, -apple-system, sans-serif;
+}
+
+/* Thanh cuộn nhẹ nhàng cho bảng dữ liệu */
+.scroll-thin::-webkit-scrollbar { height: 8px; width: 8px; }
+.scroll-thin::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 8px; }

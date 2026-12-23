@@ -1,0 +1,38 @@
+{
+  "job_id": "spark_top_categories",
+  "title": "Thể loại được mượn nhiều nhất",
+  "description": "Đếm số giao dịch theo category, groupBy category, orderBy value giảm dần — PySpark DataFrame API.",
+  "columns": [
+    "category",
+    "value"
+  ],
+  "rows": [
+    {
+      "category": "Ngoai_ngu",
+      "value": 116
+    },
+    {
+      "category": "Kinh_te",
+      "value": 109
+    },
+    {
+      "category": "CNTT",
+      "value": 106
+    },
+    {
+      "category": "Ky_nang",
+      "value": 102
+    },
+    {
+      "category": "Khoa_hoc",
+      "value": 86
+    },
+    {
+      "category": "Van_hoc",
+      "value": 81
+    }
+  ],
+  "source": "spark",
+  "generated_at": "2026-12-04T22:32:41",
+  "runtime_seconds": 0.99
+}

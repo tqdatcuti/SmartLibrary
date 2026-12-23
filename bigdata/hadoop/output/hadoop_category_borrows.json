@@ -1,0 +1,38 @@
+{
+  "source": "hadoop",
+  "job_id": "hadoop_category_borrows",
+  "title": "Lượt mượn theo thể loại",
+  "description": "MapReduce đếm giao dịch theo category: mapper phát (category, 1), Hadoop sort theo key, reducer cộng dồn.",
+  "generated_at": "2026-12-04T22:48:15",
+  "runtime_seconds": 3.85,
+  "columns": [
+    "category",
+    "value"
+  ],
+  "rows": [
+    {
+      "category": "CNTT",
+      "value": 106
+    },
+    {
+      "category": "Khoa_hoc",
+      "value": 86
+    },
+    {
+      "category": "Kinh_te",
+      "value": 109
+    },
+    {
+      "category": "Ky_nang",
+      "value": 102
+    },
+    {
+      "category": "Ngoai_ngu",
+      "value": 116
+    },
+    {
+      "category": "Van_hoc",
+      "value": 81
+    }
+  ]
+}

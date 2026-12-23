@@ -1,0 +1,24 @@
+{
+  "name": "smartlibrary-backend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "SmartLibrary — SmartLibrary API (Node.js + Express + MongoDB)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node test_api.mjs",
+    "import-data": "node ../scripts/import_data.mjs",
+    "load-results": "node ../scripts/load_results.mjs"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.0",
+    "express": "^5.1.0",
+    "mongodb": "^6.18.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

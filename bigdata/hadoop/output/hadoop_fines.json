@@ -1,0 +1,38 @@
+{
+  "source": "hadoop",
+  "job_id": "hadoop_fines",
+  "title": "Tiền phạt theo thể loại",
+  "description": "MapReduce tổng tiền phạt theo category: mapper phát (category, fine_amount), reducer cộng dồn tổng.",
+  "generated_at": "2026-12-04T22:48:27",
+  "runtime_seconds": 3.83,
+  "columns": [
+    "category",
+    "value"
+  ],
+  "rows": [
+    {
+      "category": "CNTT",
+      "value": 2720000
+    },
+    {
+      "category": "Khoa_hoc",
+      "value": 2160000
+    },
+    {
+      "category": "Kinh_te",
+      "value": 2740000
+    },
+    {
+      "category": "Ky_nang",
+      "value": 2900000
+    },
+    {
+      "category": "Ngoai_ngu",
+      "value": 3090000
+    },
+    {
+      "category": "Van_hoc",
+      "value": 2290000
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "job_id": "spark_avg_rating",
+  "title": "Rating trung bình theo thể loại",
+  "description": "Tính round(avg(rating),2) theo category, groupBy category — PySpark DataFrame API.",
+  "columns": [
+    "category",
+    "value"
+  ],
+  "rows": [
+    {
+      "category": "Khoa_hoc",
+      "value": 3.44
+    },
+    {
+      "category": "CNTT",
+      "value": 3.13
+    },
+    {
+      "category": "Ngoai_ngu",
+      "value": 3.13
+    },
+    {
+      "category": "Van_hoc",
+      "value": 3.06
+    },
+    {
+      "category": "Kinh_te",
+      "value": 3.01
+    },
+    {
+      "category": "Ky_nang",
+      "value": 2.95
+    }
+  ],
+  "source": "spark",
+  "generated_at": "2026-12-04T22:32:44",
+  "runtime_seconds": 0.66
+}

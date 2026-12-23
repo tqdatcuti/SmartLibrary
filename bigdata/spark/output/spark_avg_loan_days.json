@@ -1,0 +1,38 @@
+{
+  "job_id": "spark_avg_loan_days",
+  "title": "Thời gian mượn trung bình theo thể loại",
+  "description": "Tính round(avg(loan_days),2) theo category, groupBy category — PySpark DataFrame API.",
+  "columns": [
+    "category",
+    "value"
+  ],
+  "rows": [
+    {
+      "category": "Ky_nang",
+      "value": 27.47
+    },
+    {
+      "category": "Ngoai_ngu",
+      "value": 26.41
+    },
+    {
+      "category": "Van_hoc",
+      "value": 26.36
+    },
+    {
+      "category": "CNTT",
+      "value": 26.04
+    },
+    {
+      "category": "Khoa_hoc",
+      "value": 25.52
+    },
+    {
+      "category": "Kinh_te",
+      "value": 23.82
+    }
+  ],
+  "source": "spark",
+  "generated_at": "2026-12-04T22:32:43",
+  "runtime_seconds": 0.84
+}

@@ -1,0 +1,62 @@
+{
+  "job_id": "spark_monthly_trend",
+  "title": "Xu hướng mượn theo tháng",
+  "description": "Đếm số giao dịch mượn theo tháng (substring borrow_date 1-7), groupBy month, orderBy month tăng dần — PySpark DataFrame API.",
+  "columns": [
+    "month",
+    "value"
+  ],
+  "rows": [
+    {
+      "month": "2025-01",
+      "value": 44
+    },
+    {
+      "month": "2025-02",
+      "value": 35
+    },
+    {
+      "month": "2025-03",
+      "value": 65
+    },
+    {
+      "month": "2025-04",
+      "value": 53
+    },
+    {
+      "month": "2025-05",
+      "value": 47
+    },
+    {
+      "month": "2025-06",
+      "value": 40
+    },
+    {
+      "month": "2025-07",
+      "value": 52
+    },
+    {
+      "month": "2025-08",
+      "value": 49
+    },
+    {
+      "month": "2025-09",
+      "value": 45
+    },
+    {
+      "month": "2025-10",
+      "value": 52
+    },
+    {
+      "month": "2025-11",
+      "value": 60
+    },
+    {
+      "month": "2025-12",
+      "value": 58
+    }
+  ],
+  "source": "spark",
+  "generated_at": "2026-12-04T22:32:40",
+  "runtime_seconds": 14.93
+}

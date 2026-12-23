@@ -1,0 +1,26 @@
+{
+  "source": "hadoop",
+  "job_id": "hadoop_return_status",
+  "title": "Trạng thái trả sách",
+  "description": "MapReduce đếm theo return_status: mapper phát (status, 1), reducer cộng dồn.",
+  "generated_at": "2026-12-04T22:48:23",
+  "runtime_seconds": 4.14,
+  "columns": [
+    "status",
+    "value"
+  ],
+  "rows": [
+    {
+      "status": "Late",
+      "value": 156
+    },
+    {
+      "status": "Not_returned",
+      "value": 51
+    },
+    {
+      "status": "On_time",
+      "value": 393
+    }
+  ]
+}

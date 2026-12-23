@@ -1,0 +1,38 @@
+{
+  "job_id": "spark_reader_behavior",
+  "title": "Hành vi theo loại độc giả",
+  "description": "groupBy reader_type: borrows=count, avg_rating=round(avg(rating),2), total_fines=sum(fine_amount), late_rate=round(sum(when return_status!='On_time',1)*100/count,1) — PySpark DataFrame API.",
+  "columns": [
+    "reader_type",
+    "borrows",
+    "late_rate",
+    "avg_rating",
+    "total_fines"
+  ],
+  "rows": [
+    {
+      "reader_type": "Sinh_vien",
+      "borrows": 482,
+      "avg_rating": 3.1,
+      "total_fines": 13360000,
+      "late_rate": 33.2
+    },
+    {
+      "reader_type": "Giang_vien",
+      "borrows": 84,
+      "avg_rating": 3.06,
+      "total_fines": 2070000,
+      "late_rate": 39.3
+    },
+    {
+      "reader_type": "Khac",
+      "borrows": 34,
+      "avg_rating": 3.41,
+      "total_fines": 470000,
+      "late_rate": 41.2
+    }
+  ],
+  "source": "spark",
+  "generated_at": "2026-12-04T22:32:42",
+  "runtime_seconds": 1.09
+}
