@@ -266,13 +266,7 @@ Script `test_api.mjs` sẽ gọi thật 16 endpoint trên HTTP và đối chiế
 
 ---
 
-## 11. Câu nói khi bảo vệ đồ án
-
-> MongoDB lưu và truy vấn dữ liệu cho web. Hadoop dùng MapReduce để đếm lượt mượn, trạng thái trả và tiền phạt. Spark dùng PySpark để tính xu hướng theo tháng, điểm trung bình, thời gian mượn và phân loại độc giả. Kết quả của Hadoop và Spark được nạp lại vào MongoDB để web hiển thị.
-
----
-
-## 12. Tác giả
+## 11. Tác giả
 
 Nhóm 1 — Đồ án Big Data.  
 Mọi tài liệu bổ sung (báo cáo, kiến trúc, hướng dẫn cài đặt chi tiết) có sẵn bên trong thư mục `SmartLibrary/`.
